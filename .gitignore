@@ -1,0 +1,15 @@
+# Data files - to be stored in Google Drive instead
+*.db
+*.csv
+*.json
+fencer_data/
+*.html
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
